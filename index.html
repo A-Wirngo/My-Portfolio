@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | Web Developer & Digital Arts</title>
+    <!-- Google Fonts: Poppins for a modern look -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+    <!-- Font Awesome for icons (social, hamburger, etc.) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <!-- Your custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- ============ NAVIGATION (Sticky) ============ -->
+    <nav id="navbar">
+        <div class="container nav-container">
+            <div class="logo">Portfolio.</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#resume">Resume</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <!-- Dark Mode Toggle -->
+            <div class="theme-toggle">
+                <i class="fas fa-moon" id="themeIcon"></i>
+            </div>
+            <!-- Hamburger menu for mobile -->
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============ HOME SECTION ============ -->
+    <section id="home">
+        <div class="container home-content">
+            <div class="home-text">
+                <p class="greeting">Hello, I'm</p>
+                <h1>Abdoulatif Abdoulaye Wirngo</h1>
+                <h2>Web Developer & Digital Arts Student</h2>
+                <p class="bio-short">
+                    IAN student at ENSPM Maroua, blending web development, digital arts, 
+                    and software automation. I build practical tools for real-world problems — 
+                    from AI-powered student assistants to trading indicators.
+                </p>
+                <a href="#projects" class="btn btn-primary">View Projects <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="home-image">
+                <!-- Replace 'profile.png' with your own photo later -->
+                <img src="profil.jpg" alt="Profile Photo" />
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ ABOUT SECTION ============ -->
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <p>
+                    I am a passionate <strong>Web Developer and Digital Arts student</strong> 
+                    at ENSPM Maroua. My journey blends code with creativity — I enjoy 
+                    building full-stack web applications, experimenting with AI integrations, 
+                    and bringing ideas to life through design and animation.
+                </p>
+                <p>
+                    My goal is to become a <strong>full-stack developer</strong> with a 
+                    specialisation in <strong>AI-integrated tools</strong> that solve 
+                    everyday problems. I'm constantly learning, whether it's mastering 
+                    React, improving my Python skills, or exploring new ways to automate 
+                    workflows.
+                </p>
+                <div class="about-stats">
+                    <div><span>3+</span> Projects</div>
+                    <div><span>5+</span> Technologies</div>
+                    <div><span>1</span> Year Learning</div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- ============ SKILLS SECTION ============ -->
+    <section id="skills">
+        <div class="container">
+            <h2 class="section-title">My Skills</h2>
+            <div class="skills-grid">
+                <!-- Each skill is a card. Add/remove as you like -->
+                <div class="skill-card"><i class="fab fa-html5"></i> HTML</div>
+                <div class="skill-card"><i class="fab fa-css3-alt"></i> CSS</div>
+                <div class="skill-card"><i class="fab fa-php"></i> PHP</div>
+                <div class="skill-card"><i class="fas fa-database"></i> MySQL</div>
+                <div class="skill-card"><i class="fas fa-video"></i> Video Editing</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ PROJECTS SECTION ============ -->
+    <section id="projects">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1: AHN Connect -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <!-- Replace with your own screenshot: project1.png -->
+                        <img src="images/project1.png" alt="AHN Connect" />
+                    </div>
+                    <div class="project-info">
+                        <h3>AHN Connect</h3>
+                        <p>Social network project built with WADJONAUTES. Connects students and professionals.</p>
+                        <a href="http://ahn-enspm.camoo.net/" target="_blank" class="btn btn-small">Live Demo <i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+                <!-- Project 2: CREAVAULT-API -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <!-- Replace with your own screenshot: project2.png -->
+                        <img src="images/project2.png" alt="CREAVAULT-API" />
+                    </div>
+                    <div class="project-info">
+                        <h3>CREAVAULT-API</h3>
+                        <p>API project focusing on data storage and retrieval — still evolving with new features.</p>
+                        <a href="#" class="btn btn-small">View Details <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Add more cards as you build more projects -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ RESUME SECTION ============ -->
+    <section id="resume">
+        <div class="container resume-content">
+            <h2 class="section-title">Resume</h2>
+            <p>Download my resume to learn more about my experience and skills but for now there is no resume thanks.</p>
+            <a href="resume.pdf" download class="btn btn-primary">
+                <i class="fas fa-download"></i> Download Resume (PDF)
+            </a>
+        </div>
+    </section>
+
+    <!-- ============ CONTACT SECTION ============ -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-wrapper">
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Your Name" required />
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Your Email" required />
+                    </div>
+                    <div class="form-group">
+<textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message <i class="fas fa-paper-plane"></i></button>
+                    <p id="formFeedback" class="form-feedback"></p>
+                </form>
+                <div class="contact-info">
+                    <p><i class="fas fa-envelope"></i> abdoulatifwirngoori@gmail.com</p>
+                    <!-- Social placeholders — replace with your own links -->
+                    <div class="social-links">
+                        <a href="https://github.com/A-Wirngo" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/abdoulatif-abdoulaye-wirngo-2b854b373/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <!-- <a href="#" target="_blank"><i class="fab fa-twitter"></i></a> -->
+                       <!--  <a href="#" target="_blank"><i class="fab fa-youtube"></i></a> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Abdoulatif Abdoulaye Wirngo.</p>
+        </div>
+    </footer>
+
+    <!-- ============ SCROLL-TO-TOP BUTTON ============ -->
+    <button id="scrollTopBtn" title="Go to top"><i class="fas fa-chevron-up"></i></button>
+
+    <!-- Your custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
